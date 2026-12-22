@@ -1,2 +1,5 @@
-# Marcosmto.github.io
-Personal portfolio website - Data, BI &amp; Automation | Marcos Monteiro dos Santos
+# Marcos Monteiro — Portfolio
+
+Live site: **https://Marcosmto.github.io**
+
+Data, BI & Automation portfolio (Power BI, Excel, Python, VBA).
